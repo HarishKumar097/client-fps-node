@@ -1,0 +1,1058 @@
+lockVersion: 2.0.0
+id: 05cce6d0-4858-4f1c-9a06-dd8bc3e6fef3
+management:
+  docChecksum: 2de3e74bebee67804079bf37592d2ed9
+  docVersion: 1.0.0
+  speakeasyVersion: 1.601.0
+  generationVersion: 2.680.0
+  releaseVersion: 0.0.1
+  configChecksum: 14fca8cc637a51380e7c65a8a2a7c323
+features:
+  typescript:
+    additionalDependencies: 0.1.0
+    constsAndDefaults: 0.1.12
+    core: 3.21.20
+    defaultEnabledRetries: 0.1.0
+    devContainers: 2.90.0
+    enumUnions: 0.1.0
+    envVarSecurityUsage: 0.1.2
+    globalSecurity: 2.82.13
+    globalSecurityCallbacks: 0.1.0
+    globalServerURLs: 2.82.5
+    methodArguments: 0.1.2
+    responseFormat: 0.2.3
+    retries: 2.83.0
+    sdkHooks: 0.3.0
+    unions: 2.85.11
+generatedFiles:
+  - .devcontainer/README.md
+  - .devcontainer/devcontainer.json
+  - .devcontainer/setup.sh
+  - .gitattributes
+  - .npmignore
+  - FUNCTIONS.md
+  - RUNTIMES.md
+  - USAGE.md
+  - docs/lib/utils/retryconfig.md
+  - docs/models/addtrackrequest.md
+  - docs/models/addtrackrequesttype.md
+  - docs/models/addtrackresponse.md
+  - docs/models/addtrackresponsetype.md
+  - docs/models/audioinput.md
+  - docs/models/audioinputtype.md
+  - docs/models/badrequesterror.md
+  - docs/models/chaptersresponse.md
+  - docs/models/createmediarequest.md
+  - docs/models/createmediarequestaccesspolicy.md
+  - docs/models/createmediarequestaccessrestrictions.md
+  - docs/models/createmediarequestdomains.md
+  - docs/models/createmediarequestdomainsdefaultpolicy.md
+  - docs/models/createmediarequestlanguagecode.md
+  - docs/models/createmediarequestmaxresolution.md
+  - docs/models/createmediarequestmetadata.md
+  - docs/models/createmediarequestmp4support.md
+  - docs/models/createmediarequesttype.md
+  - docs/models/createmediarequestuseragents.md
+  - docs/models/createmediarequestuseragentsdefaultpolicy.md
+  - docs/models/createmediaresponse.md
+  - docs/models/createmediaresponsemaxresolution.md
+  - docs/models/createmediaresponsemetadata.md
+  - docs/models/createmediaresponsestatus.md
+  - docs/models/createplaylistrequest.md
+  - docs/models/createplaylistrequestcreateddate.md
+  - docs/models/createplaylistrequestmetadata.md
+  - docs/models/createplaylistrequestplayorder.md
+  - docs/models/createplaylistrequesttype.md
+  - docs/models/createplaylistrequestupdateddate.md
+  - docs/models/directupload.md
+  - docs/models/directuploadresponse.md
+  - docs/models/directuploadresponsemetadata.md
+  - docs/models/drmidresponse.md
+  - docs/models/duplicatemp4supporterror.md
+  - docs/models/duplicatereferenceiderrorresponseerror.md
+  - docs/models/errors/badrequesterror.md
+  - docs/models/errors/duplicatemp4supporterror.md
+  - docs/models/errors/duplicatereferenceiderrorresponse.md
+  - docs/models/errors/forbiddenerror.md
+  - docs/models/errors/invalidpermissionerror.md
+  - docs/models/errors/invalidplaylistidresponseerror.md
+  - docs/models/errors/mediaclipnotfounderror.md
+  - docs/models/errors/medianotfounderror.md
+  - docs/models/errors/mediaorplaybacknotfounderror.md
+  - docs/models/errors/notfounderror.md
+  - docs/models/errors/trackduplicaterequesterror.md
+  - docs/models/errors/unauthorizederror.md
+  - docs/models/errors/validationerrorresponse.md
+  - docs/models/forbiddenerror.md
+  - docs/models/generatedsubtitle.md
+  - docs/models/generatetrackresponse.md
+  - docs/models/generatetrackresponselanguagecode.md
+  - docs/models/generatetrackresponsetype.md
+  - docs/models/getallplaylistsresponse.md
+  - docs/models/imposetrack.md
+  - docs/models/input.md
+  - docs/models/invalidpermissionerror.md
+  - docs/models/invalidplaylistidresponseerror.md
+  - docs/models/invalidplaylistidresponsefield.md
+  - docs/models/media.md
+  - docs/models/mediacancelresponse.md
+  - docs/models/mediacancelresponsemetadata.md
+  - docs/models/mediaclipnotfounderror.md
+  - docs/models/mediaclipresponse.md
+  - docs/models/mediaclipresponseaccessrestrictions.md
+  - docs/models/mediaclipresponsedata.md
+  - docs/models/mediaclipresponsedomains.md
+  - docs/models/mediaclipresponsemaxresolution.md
+  - docs/models/mediaclipresponsemetadata.md
+  - docs/models/mediaclipresponsepagination.md
+  - docs/models/mediaclipresponseplaybackid.md
+  - docs/models/mediaclipresponsesourceresolution.md
+  - docs/models/mediaclipresponsestatus.md
+  - docs/models/mediaclipresponsetrack.md
+  - docs/models/mediaclipresponsetype.md
+  - docs/models/mediaclipresponseuseragents.md
+  - docs/models/mediaidsrequest.md
+  - docs/models/mediamaxresolution.md
+  - docs/models/mediametadata.md
+  - docs/models/mediamp4support.md
+  - docs/models/medianotfounderror.md
+  - docs/models/mediaorplaybacknotfounderror.md
+  - docs/models/mediasourceresolution.md
+  - docs/models/mediastatus.md
+  - docs/models/moderation.md
+  - docs/models/moderationresponse.md
+  - docs/models/namedentitiesresponse.md
+  - docs/models/notfounderrorerror.md
+  - docs/models/operations/addmediatoplaylistrequest.md
+  - docs/models/operations/addmediatrackrequest.md
+  - docs/models/operations/addmediatrackrequestbody.md
+  - docs/models/operations/addmediatrackresponse.md
+  - docs/models/operations/canceluploadrequest.md
+  - docs/models/operations/canceluploadresponse.md
+  - docs/models/operations/changemediaorderinplaylistrequest.md
+  - docs/models/operations/configuration.md
+  - docs/models/operations/createmediaplaybackidaccesspolicy.md
+  - docs/models/operations/createmediaplaybackidaccessrestrictions.md
+  - docs/models/operations/createmediaplaybackiddata.md
+  - docs/models/operations/createmediaplaybackiddomains.md
+  - docs/models/operations/createmediaplaybackiddomainsdefaultpolicy.md
+  - docs/models/operations/createmediaplaybackidrequest.md
+  - docs/models/operations/createmediaplaybackidrequestbody.md
+  - docs/models/operations/createmediaplaybackidresponse.md
+  - docs/models/operations/createmediaplaybackiduseragents.md
+  - docs/models/operations/createmediaplaybackiduseragentsdefaultpolicy.md
+  - docs/models/operations/createmediaresponse.md
+  - docs/models/operations/deleteaplaylistrequest.md
+  - docs/models/operations/deletemediafromplaylistrequest.md
+  - docs/models/operations/deletemediaplaybackidrequest.md
+  - docs/models/operations/deletemediaplaybackidresponse.md
+  - docs/models/operations/deletemediarequest.md
+  - docs/models/operations/deletemediaresponse.md
+  - docs/models/operations/deletemediatrackrequest.md
+  - docs/models/operations/deletemediatrackresponse.md
+  - docs/models/operations/directuploadvideomediaaccesspolicy.md
+  - docs/models/operations/directuploadvideomediaaccessrestrictions.md
+  - docs/models/operations/directuploadvideomediadomains.md
+  - docs/models/operations/directuploadvideomediadomainsdefaultpolicy.md
+  - docs/models/operations/directuploadvideomediametadata.md
+  - docs/models/operations/directuploadvideomediamoderation.md
+  - docs/models/operations/directuploadvideomediamp4support.md
+  - docs/models/operations/directuploadvideomediarequest.md
+  - docs/models/operations/directuploadvideomediaresponse.md
+  - docs/models/operations/directuploadvideomediatype.md
+  - docs/models/operations/directuploadvideomediauseragents.md
+  - docs/models/operations/directuploadvideomediauseragentsdefaultpolicy.md
+  - docs/models/operations/filet.md
+  - docs/models/operations/generatesubtitletrackrequest.md
+  - docs/models/operations/generatesubtitletrackresponse.md
+  - docs/models/operations/getallplaylistsrequest.md
+  - docs/models/operations/getdrmconfigurationbyidrequest.md
+  - docs/models/operations/getdrmconfigurationbyidresponse.md
+  - docs/models/operations/getdrmconfigurationrequest.md
+  - docs/models/operations/getdrmconfigurationresponse.md
+  - docs/models/operations/getmediaclipsorderby.md
+  - docs/models/operations/getmediaclipsrequest.md
+  - docs/models/operations/getmediaclipsresponse.md
+  - docs/models/operations/getmediarequest.md
+  - docs/models/operations/getmediaresponse.md
+  - docs/models/operations/getplaybackidaccesspolicy.md
+  - docs/models/operations/getplaybackiddata.md
+  - docs/models/operations/getplaybackidrequest.md
+  - docs/models/operations/getplaybackidresponse.md
+  - docs/models/operations/getplaylistbyidrequest.md
+  - docs/models/operations/input.md
+  - docs/models/operations/languagecode.md
+  - docs/models/operations/listliveclipsorderby.md
+  - docs/models/operations/listliveclipsrequest.md
+  - docs/models/operations/listliveclipsresponse.md
+  - docs/models/operations/listmediaorderby.md
+  - docs/models/operations/listmediarequest.md
+  - docs/models/operations/listmediaresponse.md
+  - docs/models/operations/listuploadsorderby.md
+  - docs/models/operations/listuploadsrequest.md
+  - docs/models/operations/listuploadsresponse.md
+  - docs/models/operations/maxresolution.md
+  - docs/models/operations/pushmediasettings.md
+  - docs/models/operations/resolution.md
+  - docs/models/operations/retrievemediainputinfodata.md
+  - docs/models/operations/retrievemediainputinforequest.md
+  - docs/models/operations/retrievemediainputinforesponse.md
+  - docs/models/operations/subtitles.md
+  - docs/models/operations/subtitlesmetadata.md
+  - docs/models/operations/summary.md
+  - docs/models/operations/updateaplaylistrequest.md
+  - docs/models/operations/updatedmediametadata.md
+  - docs/models/operations/updatedmediarequest.md
+  - docs/models/operations/updatedmediarequestbody.md
+  - docs/models/operations/updatedmediaresponse.md
+  - docs/models/operations/updatedmp4supportmp4support.md
+  - docs/models/operations/updatedmp4supportrequest.md
+  - docs/models/operations/updatedmp4supportrequestbody.md
+  - docs/models/operations/updatedmp4supportresponse.md
+  - docs/models/operations/updatedsourceaccessrequest.md
+  - docs/models/operations/updatedsourceaccessrequestbody.md
+  - docs/models/operations/updatedsourceaccessresponse.md
+  - docs/models/operations/updatemediachaptersrequest.md
+  - docs/models/operations/updatemediachaptersrequestbody.md
+  - docs/models/operations/updatemediachaptersresponse.md
+  - docs/models/operations/updatemediamoderationmoderation.md
+  - docs/models/operations/updatemediamoderationrequest.md
+  - docs/models/operations/updatemediamoderationrequestbody.md
+  - docs/models/operations/updatemediamoderationresponse.md
+  - docs/models/operations/updatemediamoderationtype.md
+  - docs/models/operations/updatemedianamedentitiesrequest.md
+  - docs/models/operations/updatemedianamedentitiesrequestbody.md
+  - docs/models/operations/updatemedianamedentitiesresponse.md
+  - docs/models/operations/updatemediasummaryrequest.md
+  - docs/models/operations/updatemediasummaryrequestbody.md
+  - docs/models/operations/updatemediasummaryresponse.md
+  - docs/models/operations/updatemediatrackrequest.md
+  - docs/models/operations/updatemediatrackresponse.md
+  - docs/models/pagination.md
+  - docs/models/placement.md
+  - docs/models/playbackid.md
+  - docs/models/playbackidaccesspolicy.md
+  - docs/models/playbackidaccessrestrictions.md
+  - docs/models/playbackiddomains.md
+  - docs/models/playbackiddomainsdefaultpolicy.md
+  - docs/models/playbackiduseragents.md
+  - docs/models/playbackiduseragentsdefaultpolicy.md
+  - docs/models/playlistbyidresponse.md
+  - docs/models/playlistbyidresponsedata.md
+  - docs/models/playlistbyidresponsemedialist.md
+  - docs/models/playlistbyidresponsetype.md
+  - docs/models/playlistcreatedresponse.md
+  - docs/models/playlistcreatedschema.md
+  - docs/models/playlistcreatedschemacreateddate.md
+  - docs/models/playlistcreatedschemamedialist.md
+  - docs/models/playlistcreatedschemametadata.md
+  - docs/models/playlistcreatedschemaplayorder.md
+  - docs/models/playlistcreatedschematype.md
+  - docs/models/playlistcreatedschemaupdateddate.md
+  - docs/models/playlistitem.md
+  - docs/models/playlistitemtype.md
+  - docs/models/security.md
+  - docs/models/segment1.md
+  - docs/models/segment2.md
+  - docs/models/segmentunion.md
+  - docs/models/subtitleinput.md
+  - docs/models/subtitleinputlanguagecode.md
+  - docs/models/subtitles.md
+  - docs/models/subtitlesmetadata.md
+  - docs/models/successresponse.md
+  - docs/models/summary.md
+  - docs/models/summaryresponse.md
+  - docs/models/track.md
+  - docs/models/trackduplicaterequesterror.md
+  - docs/models/tracksubtitlesgeneraterequest.md
+  - docs/models/tracksubtitlesgeneraterequestlanguagecode.md
+  - docs/models/unauthorizederror.md
+  - docs/models/updateplaylistrequest.md
+  - docs/models/updatetrackrequest.md
+  - docs/models/updatetrackresponse.md
+  - docs/models/updatetrackresponsetype.md
+  - docs/models/validationerrorresponseerror.md
+  - docs/models/validationerrorresponsefield.md
+  - docs/models/videoinput.md
+  - docs/models/watermarkinput.md
+  - docs/models/watermarkinputtype.md
+  - docs/models/xalign.md
+  - docs/models/yalign.md
+  - docs/sdks/clientsdkfps/README.md
+  - docs/sdks/drmconfigurations/README.md
+  - docs/sdks/inputvideo/README.md
+  - docs/sdks/invideoaifeatures/README.md
+  - docs/sdks/managevideos/README.md
+  - docs/sdks/playback/README.md
+  - docs/sdks/playlist/README.md
+  - eslint.config.mjs
+  - examples/.env.template
+  - examples/README.md
+  - examples/inputVideoCreateMedia.example.ts
+  - examples/package.json
+  - jsr.json
+  - package.json
+  - src/core.ts
+  - src/funcs/drmConfigurationsGetDRMConfiguration.ts
+  - src/funcs/drmConfigurationsGetDRMConfigurationById.ts
+  - src/funcs/inVideoAIFeaturesUpdateMediaChapters.ts
+  - src/funcs/inVideoAIFeaturesUpdateMediaModeration.ts
+  - src/funcs/inVideoAIFeaturesUpdateMediaNamedEntities.ts
+  - src/funcs/inVideoAIFeaturesUpdateMediaSummary.ts
+  - src/funcs/inputVideoCreateMedia.ts
+  - src/funcs/inputVideoDirectUploadVideoMedia.ts
+  - src/funcs/manageVideosAddMediaTrack.ts
+  - src/funcs/manageVideosCancelUpload.ts
+  - src/funcs/manageVideosDeleteMedia.ts
+  - src/funcs/manageVideosDeleteMediaTrack.ts
+  - src/funcs/manageVideosGenerateSubtitleTrack.ts
+  - src/funcs/manageVideosGetMedia.ts
+  - src/funcs/manageVideosGetMediaClips.ts
+  - src/funcs/manageVideosListLiveClips.ts
+  - src/funcs/manageVideosListMedia.ts
+  - src/funcs/manageVideosListUploads.ts
+  - src/funcs/manageVideosRetrieveMediaInputInfo.ts
+  - src/funcs/manageVideosUpdateMediaTrack.ts
+  - src/funcs/manageVideosUpdatedMedia.ts
+  - src/funcs/manageVideosUpdatedMp4Support.ts
+  - src/funcs/manageVideosUpdatedSourceAccess.ts
+  - src/funcs/playbackCreateMediaPlaybackId.ts
+  - src/funcs/playbackDeleteMediaPlaybackId.ts
+  - src/funcs/playbackGetPlaybackId.ts
+  - src/funcs/playlistAddMediaToPlaylist.ts
+  - src/funcs/playlistChangeMediaOrderInPlaylist.ts
+  - src/funcs/playlistCreateAPlaylist.ts
+  - src/funcs/playlistDeleteAPlaylist.ts
+  - src/funcs/playlistDeleteMediaFromPlaylist.ts
+  - src/funcs/playlistGetAllPlaylists.ts
+  - src/funcs/playlistGetPlaylistById.ts
+  - src/funcs/playlistUpdateAPlaylist.ts
+  - src/hooks/hooks.ts
+  - src/hooks/index.ts
+  - src/hooks/types.ts
+  - src/index.ts
+  - src/lib/base64.ts
+  - src/lib/config.ts
+  - src/lib/dlv.ts
+  - src/lib/encodings.ts
+  - src/lib/env.ts
+  - src/lib/files.ts
+  - src/lib/http.ts
+  - src/lib/is-plain-object.ts
+  - src/lib/logger.ts
+  - src/lib/matchers.ts
+  - src/lib/primitives.ts
+  - src/lib/retries.ts
+  - src/lib/schemas.ts
+  - src/lib/sdks.ts
+  - src/lib/security.ts
+  - src/lib/url.ts
+  - src/models/addtrackrequest.ts
+  - src/models/addtrackresponse.ts
+  - src/models/audioinput.ts
+  - src/models/badrequesterror.ts
+  - src/models/chaptersresponse.ts
+  - src/models/createmediarequest.ts
+  - src/models/createmediaresponse.ts
+  - src/models/createplaylistrequest.ts
+  - src/models/directupload.ts
+  - src/models/directuploadresponse.ts
+  - src/models/drmidresponse.ts
+  - src/models/duplicatemp4supporterror.ts
+  - src/models/duplicatereferenceiderrorresponse.ts
+  - src/models/errors/badrequesterror.ts
+  - src/models/errors/clientsdkfpsdefaulterror.ts
+  - src/models/errors/clientsdkfpserror.ts
+  - src/models/errors/duplicatemp4supporterror.ts
+  - src/models/errors/duplicatereferenceiderrorresponse.ts
+  - src/models/errors/forbiddenerror.ts
+  - src/models/errors/httpclienterrors.ts
+  - src/models/errors/index.ts
+  - src/models/errors/invalidpermissionerror.ts
+  - src/models/errors/invalidplaylistidresponseerror.ts
+  - src/models/errors/mediaclipnotfounderror.ts
+  - src/models/errors/medianotfounderror.ts
+  - src/models/errors/mediaorplaybacknotfounderror.ts
+  - src/models/errors/notfounderror.ts
+  - src/models/errors/responsevalidationerror.ts
+  - src/models/errors/sdkvalidationerror.ts
+  - src/models/errors/trackduplicaterequesterror.ts
+  - src/models/errors/unauthorizederror.ts
+  - src/models/errors/validationerrorresponse.ts
+  - src/models/forbiddenerror.ts
+  - src/models/generatetrackresponse.ts
+  - src/models/getallplaylistsresponse.ts
+  - src/models/index.ts
+  - src/models/invalidpermissionerror.ts
+  - src/models/invalidplaylistidresponseerror.ts
+  - src/models/media.ts
+  - src/models/mediacancelresponse.ts
+  - src/models/mediaclipnotfounderror.ts
+  - src/models/mediaclipresponse.ts
+  - src/models/mediaidsrequest.ts
+  - src/models/medianotfounderror.ts
+  - src/models/mediaorplaybacknotfounderror.ts
+  - src/models/moderationresponse.ts
+  - src/models/namedentitiesresponse.ts
+  - src/models/notfounderror.ts
+  - src/models/operations/addmediatoplaylist.ts
+  - src/models/operations/addmediatrack.ts
+  - src/models/operations/cancelupload.ts
+  - src/models/operations/changemediaorderinplaylist.ts
+  - src/models/operations/createmedia.ts
+  - src/models/operations/createmediaplaybackid.ts
+  - src/models/operations/deleteaplaylist.ts
+  - src/models/operations/deletemedia.ts
+  - src/models/operations/deletemediafromplaylist.ts
+  - src/models/operations/deletemediaplaybackid.ts
+  - src/models/operations/deletemediatrack.ts
+  - src/models/operations/directuploadvideomedia.ts
+  - src/models/operations/generatesubtitletrack.ts
+  - src/models/operations/getallplaylists.ts
+  - src/models/operations/getdrmconfiguration.ts
+  - src/models/operations/getdrmconfigurationbyid.ts
+  - src/models/operations/getmedia.ts
+  - src/models/operations/getmediaclips.ts
+  - src/models/operations/getplaybackid.ts
+  - src/models/operations/getplaylistbyid.ts
+  - src/models/operations/index.ts
+  - src/models/operations/listliveclips.ts
+  - src/models/operations/listmedia.ts
+  - src/models/operations/listuploads.ts
+  - src/models/operations/retrievemediainputinfo.ts
+  - src/models/operations/updateaplaylist.ts
+  - src/models/operations/updatedmedia.ts
+  - src/models/operations/updatedmp4support.ts
+  - src/models/operations/updatedsourceaccess.ts
+  - src/models/operations/updatemediachapters.ts
+  - src/models/operations/updatemediamoderation.ts
+  - src/models/operations/updatemedianamedentities.ts
+  - src/models/operations/updatemediasummary.ts
+  - src/models/operations/updatemediatrack.ts
+  - src/models/pagination.ts
+  - src/models/playbackid.ts
+  - src/models/playlistbyidresponse.ts
+  - src/models/playlistcreatedresponse.ts
+  - src/models/playlistcreatedschema.ts
+  - src/models/playlistitem.ts
+  - src/models/security.ts
+  - src/models/subtitleinput.ts
+  - src/models/successresponse.ts
+  - src/models/summaryresponse.ts
+  - src/models/track.ts
+  - src/models/trackduplicaterequesterror.ts
+  - src/models/tracksubtitlesgeneraterequest.ts
+  - src/models/unauthorizederror.ts
+  - src/models/updateplaylistrequest.ts
+  - src/models/updatetrackrequest.ts
+  - src/models/updatetrackresponse.ts
+  - src/models/validationerrorresponse.ts
+  - src/models/videoinput.ts
+  - src/models/watermarkinput.ts
+  - src/sdk/drmconfigurations.ts
+  - src/sdk/index.ts
+  - src/sdk/inputvideo.ts
+  - src/sdk/invideoaifeatures.ts
+  - src/sdk/managevideos.ts
+  - src/sdk/playback.ts
+  - src/sdk/playlist.ts
+  - src/sdk/sdk.ts
+  - src/types/async.ts
+  - src/types/blobs.ts
+  - src/types/constdatetime.ts
+  - src/types/enums.ts
+  - src/types/fp.ts
+  - src/types/index.ts
+  - src/types/operations.ts
+  - src/types/rfcdate.ts
+  - src/types/streams.ts
+  - tsconfig.json
+examples:
+  create-media:
+    speakeasy-default-create-media:
+      requestBody:
+        application/json: {"inputs": [{"type": "video", "url": "https://static.fastpix.io/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4", "startTime": 0, "endTime": 60}, {"type": "watermark", "url": "https://static.fastpix.io/watermark-4k.png", "placement": {"xAlign": "left", "xMargin": "10%", "yAlign": "top", "yMargin": "10%"}}], "metadata": {}, "subtitles": {"languageName": "name", "metadata": {}, "languageCode": "en"}, "accessPolicy": "public", "mp4Support": "capped_4k", "optimizeAudio": true, "maxResolution": "1080p"}
+      responses:
+        "201":
+          application/json: {"success": true, "data": [{"id": "ffc4e8dd-544c-4ade-bdf1-ac31cb4e6b8f", "trial": false, "status": "created", "createdAt": "2025-01-09T06:39:13.759544Z", "updatedAt": "2025-01-09T06:39:13.759588Z", "playbackIds": [{"id": "df5be71b-96dc-4edd-bdba-dcc43ab60309", "accessPolicy": "public", "accessRestrictions": {"domains": {"defaultPolicy": "allow", "allow": [], "deny": []}, "userAgents": {"defaultPolicy": "allow", "allow": [], "deny": []}}}], "metadata": {}, "maxResolution": "1080p"}]}
+        "400":
+          application/json: {"success": false, "error": {"code": 400, "message": "trial plan limits reached. Please upgrade", "description": "trial plan limits reached. Please upgrade plan to continue"}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  direct-upload-video-media:
+    speakeasy-default-direct-upload-video-media:
+      requestBody:
+        application/json: {"corsOrigin": "*", "pushMediaSettings": {"accessPolicy": "public", "metadata": {}, "optimizeAudio": true, "maxResolution": "1080p"}}
+      responses:
+        "201":
+          application/json: {"success": true, "data": {"status": "waiting", "url": "https://storage.googleapis.com/fastpix-uploads-us/8a5ab157-c586-458a-bb2e-caa8a8b76a19/4190bbde-4c34-41e4-b70e-90ba2aa0b79e?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=dev-staging-pub-sub%40fastpix-vms.iam.gserviceaccount.com%2F20250708%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250708T071545Z&X-Goog-Expires=14400&X-Goog-SignedHeaders=host%3Bx-goog-resumable&X-Goog-Signature=7be4a17c181b222f5f70e5156843585dc2a9769d61126d77c7b83413a97256cbb8214aa09a8977ce09c1023148ef0f1f42265ddc436df29e66e00e76fbbed13b01e01bc95d15aa65aef695ef7556a306fad5cdc8bf81049ac17e8e95dd95dc80bac3ca684c584dc7a23494f3b29c2dfe9c039a5152d66dddb603c20409d0fda685981b3dfe0f8e0f34fc983d444fce9bbe0dda750a3eb756d1e2887ffa1aef242f208b157988c5fc5f68aa574dd1ef401162f150bc8d5218156d9655c368b359ad5b12c96d2e69654d4da87f34c4df9f22613cdd88357c448aa1f340e11e482e53156bc18a256e4dcf2b37a0ee875c9c941f978ab660637acfc3ccddb37628e8", "timeout": 14400, "corsOrigin": "*", "pushMediaSettings": {"playbackIds": [{"accessPolicy": "public", "accessRestrictions": {"domains": {"defaultPolicy": "allow", "allow": [], "deny": []}, "userAgents": {"defaultPolicy": "allow", "allow": [], "deny": []}}}], "metadata": {}}}}
+        "400":
+          application/json: {"success": false, "error": {"code": 400, "message": "trial plan limits reached. Please upgrade", "description": "trial plan limits reached. Please upgrade plan to continue"}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  list-media:
+    speakeasy-default-list-media:
+      parameters:
+        query:
+          limit: 20
+          offset: 1
+          orderBy: "desc"
+      responses:
+        "200":
+          application/json: {"success": true, "data": [{"thumbnail": "https://images.fastpix.io/837f028b-dcaf-4c23-b368-3748641f74ac/thumbnail.png", "id": "cfeec1a3-6cbd-40df-a425-2ed7f8f72ced", "workspaceId": "6dc2b4e0-0615-42fd-a580-1f4aad932dfe", "metadata": {}, "maxResolution": "1080p", "sourceResolution": "1080p", "status": "failed", "sourceAccess": false, "playbackIds": [{"id": "837f028b-dcaf-4c23-b368-3748641f74ac", "accessPolicy": "public", "accessRestrictions": {"domains": {"defaultPolicy": "allow", "allow": [], "deny": []}, "userAgents": {"defaultPolicy": "allow", "allow": [], "deny": []}}}], "tracks": [{"id": "f301a2a1-b40d-40fa-b419-4d0cd92a62f8", "type": "video", "width": 1920, "height": 1080, "frameRate": "30/1", "closedCaptions": false}], "duration": "00:00:10", "frameRate": "30/1", "aspectRatio": "16:9", "createdAt": "2025-01-09T06:44:44.617138Z", "updatedAt": "2025-01-09T06:44:53.742648Z"}], "pagination": {"totalRecords": 100, "currentOffset": 1, "offsetCount": 10}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  list-live-clips:
+    speakeasy-default-list-live-clips:
+      parameters:
+        path:
+          livestreamId: "b6f71268143f70c798a7851a0a92dcbf"
+        query:
+          limit: 20
+          offset: 1
+          orderBy: "desc"
+      responses:
+        "200":
+          application/json: {"success": true, "data": [{"thumbnail": "https://images.fastpix.io/837f028b-dcaf-4c23-b368-3748641f74ac/thumbnail.png", "id": "cfeec1a3-6cbd-40df-a425-2ed7f8f72ced", "workspaceId": "6dc2b4e0-0615-42fd-a580-1f4aad932dfe", "metadata": {}, "maxResolution": "1080p", "sourceResolution": "1080p", "status": "created", "sourceAccess": false, "playbackIds": [{"id": "837f028b-dcaf-4c23-b368-3748641f74ac", "accessPolicy": "public", "accessRestrictions": {"domains": {"defaultPolicy": "allow", "allow": [], "deny": []}, "userAgents": {"defaultPolicy": "allow", "allow": [], "deny": []}}}], "tracks": [{"id": "f301a2a1-b40d-40fa-b419-4d0cd92a62f8", "type": "video", "width": 1920, "height": 1080, "frameRate": "30/1", "closedCaptions": false}], "duration": "00:00:10", "frameRate": "30/1", "aspectRatio": "16:9", "createdAt": "2025-01-09T06:44:44.617138Z", "updatedAt": "2025-01-09T06:44:53.742648Z"}], "pagination": {"totalRecords": 100, "currentOffset": 1, "offsetCount": 10}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  get-media:
+    speakeasy-default-get-media:
+      parameters:
+        path:
+          mediaId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+      responses:
+        "200":
+          application/json: {"success": true, "data": {"thumbnail": "https://images.fastpix.io/837f028b-dcaf-4c23-b368-3748641f74ac/thumbnail.png", "id": "cfeec1a3-6cbd-40df-a425-2ed7f8f72ced", "workspaceId": "6dc2b4e0-0615-42fd-a580-1f4aad932dfe", "metadata": {}, "maxResolution": "1080p", "sourceResolution": "1080p", "status": "ready", "sourceAccess": false, "playbackIds": [{"id": "837f028b-dcaf-4c23-b368-3748641f74ac", "accessPolicy": "public", "accessRestrictions": {"domains": {"defaultPolicy": "allow", "allow": [], "deny": []}, "userAgents": {"defaultPolicy": "allow", "allow": [], "deny": []}}}], "tracks": [{"id": "f301a2a1-b40d-40fa-b419-4d0cd92a62f8", "type": "video", "width": 1920, "height": 1080, "frameRate": "30/1", "closedCaptions": false}], "duration": "00:00:10", "frameRate": "30/1", "aspectRatio": "16:9", "createdAt": "2025-01-09T06:44:44.617138Z", "updatedAt": "2025-01-09T06:44:53.742648Z"}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  updated-media:
+    speakeasy-default-updated-media:
+      parameters:
+        path:
+          mediaId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+      requestBody:
+        application/json: {"metadata": {}}
+      responses:
+        "200":
+          application/json: {"success": true, "data": {"thumbnail": "https://images.fastpix.io/837f028b-dcaf-4c23-b368-3748641f74ac/thumbnail.png", "id": "cfeec1a3-6cbd-40df-a425-2ed7f8f72ced", "workspaceId": "6dc2b4e0-0615-42fd-a580-1f4aad932dfe", "metadata": {}, "maxResolution": "1080p", "sourceResolution": "1080p", "status": "preparing", "sourceAccess": false, "playbackIds": [{"id": "837f028b-dcaf-4c23-b368-3748641f74ac", "accessPolicy": "public", "accessRestrictions": {"domains": {"defaultPolicy": "allow", "allow": [], "deny": []}, "userAgents": {"defaultPolicy": "allow", "allow": [], "deny": []}}}], "tracks": [{"id": "f301a2a1-b40d-40fa-b419-4d0cd92a62f8", "type": "video", "width": 1920, "height": 1080, "frameRate": "30/1", "closedCaptions": false}], "duration": "00:00:10", "frameRate": "30/1", "aspectRatio": "16:9", "createdAt": "2025-01-09T06:44:44.617138Z", "updatedAt": "2025-01-09T06:44:53.742648Z"}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  delete-media:
+    speakeasy-default-delete-media:
+      parameters:
+        path:
+          mediaId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+      responses:
+        "200":
+          application/json: {"success": true}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  Add-media-track:
+    speakeasy-default-add-media-track:
+      parameters:
+        path:
+          mediaId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+      requestBody:
+        application/json: {"tracks": {"url": "https://static.fastpix.io/music-1.mp3", "type": "audio", "languageCode": "it", "languageName": "Italian"}}
+      responses:
+        "200":
+          application/json: {"success": true, "data": {"id": "ace60fc7-e876-4fc6-b9d9-c33fa242f84b", "type": "audio", "url": "https://static.fastpix.io/music-1.mp3", "languageCode": "it", "languageName": "Italian"}}
+        "400":
+          application/json: {"success": false, "error": {"code": 400, "message": "duplicate language name", "description": "Duplicate language name exists for the given track ID."}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  cancel-upload:
+    speakeasy-default-cancel-upload:
+      parameters:
+        path:
+          uploadId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+      responses:
+        "200":
+          application/json: {"success": true, "data": {"uploadId": "beff5537-de85-42e1-a673-2a405cd94177", "trial": false, "status": "cancelled", "url": "https://storage.googleapis.com/uploads-fp-asia/338acdeb-29d4-438b-a40c-1d4105134462/26b1a17d-4b0b-44f8-96b8-cc33cabc962e?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=fp-prod@fastpix-vms.iam.gserviceaccount.com/20250716/auto/storage/goog4_request&X-Goog-Date=20250716T132746Z&X-Goog-Expires=14400&X-Goog-SignedHeaders=host;x-goog-resumable&X-Goog-Signature=4eb42c38711d915f2b6792edacc48ed79bde9f02f829a084dfe09830e6d0e5ec50f2f3157964ed7e32d44b02e3967bf2e0ffeb7ca9335d65ae15b3ac33c7cb40ec710939c4a12202b749bdb4e3f7af8aba2746b41a642130280a372e4615e9773cea98f231388c9fde385f96142ffa901a900949e305c7d5b4c82590c3493aaf60ac5424d4f112fbf4120b7891adf9a7e17968328cd1128fe7b6f55447d15b562624a8e7539824d10e808a729906ac6fe8b2f561424f3e0db14eecad6e21f4f18513519a975c2c50e8304a5a723723e32aa9ac659d9b9875a85f29f007d57bb69c49b5ff9099e5a9834db7199e73ca01cf0dd85cae599203d3180fa27cfdd08d&upload_id=ABgVH88kcXwWvPOlER2G4UvAnrdQw80h_nfjMqwL-jFe6wpLvfBifpBtlnvPtN2BQQTOWggTpKAQ6uGHIJLDp1LHo2g1eePyfjqNi3oRiwxOBU8", "timeout": 14400, "corsOrigin": "*", "maxResolution": "1080p", "accessPolicy": "public", "metadata": {}}}
+        "400":
+          application/json: {"success": false, "error": {"code": 400, "message": "trial plan limits reached. Please upgrade", "description": "trial plan limits reached. Please upgrade plan to continue"}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  update-media-track:
+    speakeasy-default-update-media-track:
+      parameters:
+        path:
+          trackId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+          mediaId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+      requestBody:
+        application/json: {"url": "http://commondatastorage.googleapis.com/codeskulptor-assets/sounddogs/thrust.vtt", "languageCode": "fr", "languageName": "french"}
+      responses:
+        "200":
+          application/json: {"success": true, "data": {"id": "2452ca23-b7ed-4daf-babf-841996b0100e", "type": "subtitle", "url": "http://commondatastorage.googleapis.com/codeskulptor-assets/sounddogs/thrust.vtt", "languageCode": "fr", "languageName": "french"}}
+        "400":
+          application/json: {"success": false, "error": {"code": 400, "message": "duplicate language name", "description": "Duplicate language name exists for the given track ID."}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  delete-media-track:
+    speakeasy-default-delete-media-track:
+      parameters:
+        path:
+          mediaId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+          trackId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+      responses:
+        "200":
+          application/json: {"success": true}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  Generate-subtitle-track:
+    speakeasy-default-generate-subtitle-track:
+      parameters:
+        path:
+          mediaId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+          trackId: "d46f5df9-1a8f-4f0a-b56e-9f5b5d5b9e21"
+      requestBody:
+        application/json: {"languageName": "English", "metadata": {"key1": "value1"}, "languageCode": "cs-CZ"}
+      responses:
+        "200":
+          application/json: {"success": true, "data": {"id": "ace60fc7-e876-4fc6-b9d9-c33fa242f84b", "type": "subtitle", "languageCode": "fr-CH", "languageName": "Italian"}}
+        "400":
+          application/json: {"success": false, "error": {"code": 400, "message": "duplicate language name", "description": "Duplicate language name exists for the given track ID."}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  updated-source-access:
+    speakeasy-default-updated-source-access:
+      parameters:
+        path:
+          mediaId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+      requestBody:
+        application/json: {"sourceAccess": true}
+      responses:
+        "200":
+          application/json: {"success": true, "data": {"thumbnail": "https://venus-images.fastpix.dev/cf41c9f7-ece3-4efe-8d31-c6e000dc422b/thumbnail.png", "id": "eb56a668-0354-40c2-9233-f3197e1baabd", "workspaceId": "c788be40-91a5-4d2d-abf7-47398a6276a1", "metadata": {}, "maxResolution": "1080p", "sourceResolution": "1080p", "status": "ready", "sourceAccess": true, "playbackIds": [{"id": "cf41c9f7-ece3-4efe-8d31-c6e000dc422b", "accessPolicy": "public", "accessRestrictions": {"domains": {"defaultPolicy": "allow", "allow": [], "deny": []}, "userAgents": {"defaultPolicy": "allow", "allow": [], "deny": []}}}], "tracks": [{"id": "344fd5bc-82af-4d11-bc1c-785d9e6f9aef", "type": "video", "width": 1920, "height": 1080, "frameRate": "30/1", "closedCaptions": false}], "duration": "00:00:10", "frameRate": "30/1", "aspectRatio": "16:9", "createdAt": "2024-12-06T03:47:26.489888Z", "updatedAt": "2024-12-06T03:47:47.593400Z"}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  updated-mp4Support:
+    speakeasy-default-updated-mp4-support:
+      parameters:
+        path:
+          mediaId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+      requestBody:
+        application/json: {"mp4Support": "capped_4k"}
+      responses:
+        "200":
+          application/json: {"success": true, "data": {"thumbnail": "https://venus-images.fastpix.dev/cf41c9f7-ece3-4efe-8d31-c6e000dc422b/thumbnail.png", "id": "eb56a668-0354-40c2-9233-f3197e1baabd", "workspaceId": "c788be40-91a5-4d2d-abf7-47398a6276a1", "metadata": {}, "maxResolution": "1080p", "sourceResolution": "1080p", "status": "ready", "mp4Support": "capped_4k", "sourceAccess": true, "playbackIds": [{"id": "cf41c9f7-ece3-4efe-8d31-c6e000dc422b", "accessPolicy": "public", "accessRestrictions": {"domains": {"defaultPolicy": "allow", "allow": [], "deny": []}, "userAgents": {"defaultPolicy": "allow", "allow": [], "deny": []}}}], "tracks": [{"id": "344fd5bc-82af-4d11-bc1c-785d9e6f9aef", "type": "video", "width": 1920, "height": 1080, "frameRate": "30/1", "closedCaptions": false}], "duration": "00:00:10", "frameRate": "30/1", "aspectRatio": "16:9", "createdAt": "2024-12-06T03:47:26.489888Z", "updatedAt": "2024-12-06T03:47:47.593400Z"}}
+        "400":
+          application/json: {"success": false, "error": {"code": 400, "message": "mp4Support value already exists", "description": "The mp4Support value you are trying to update is already set to the same value. Please check mp4Support of the media before attempting again."}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  retrieveMediaInputInfo:
+    speakeasy-default-retrieve-media-input-info:
+      parameters:
+        path:
+          mediaId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+      responses:
+        "200":
+          application/json: {"success": true, "data": [{"configuration": {"url": "https://static.fastpix.io/sample.mp4"}, "file": {"containerFormat": "mp4", "tracks": [{"id": "00dad16c-555c-454a-b552-38d1ac5a26b3", "type": "audio", "closedCaptions": false}, {"id": "6eb56a83-9a8b-47a5-94b2-cadb4458cf4d", "type": "video", "width": 1280, "height": 720, "frameRate": "30/1", "closedCaptions": false}]}}]}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  list-uploads:
+    speakeasy-default-list-uploads:
+      parameters:
+        query:
+          limit: 20
+          offset: 1
+          orderBy: "desc"
+      responses:
+        "200":
+          application/json: {"success": true, "data": [{"status": "waiting", "url": "https://storage.fastpix.net/uploads/7619ee69-d758-4589-80ee-965f6bfc922c/9149264c-6cb9-40d3-9313-95a85c56135e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=assets-svc%2F20250109%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250109T084749Z&X-Amz-Expires=14400&X-Amz-SignedHeaders=host&X-Amz-Signature=f0a1e3798792543bff7fed64314cc386f56adc1bc1a65f6d4d9c137c6998b6ce", "timeout": 14400, "corsOrigin": "*", "pushMediaSettings": {"playbackIds": [{"accessPolicy": "public", "accessRestrictions": {"domains": {"defaultPolicy": "allow", "allow": [], "deny": []}, "userAgents": {"defaultPolicy": "allow", "allow": [], "deny": []}}}], "metadata": {}}}], "pagination": {"totalRecords": 100, "currentOffset": 1, "offsetCount": 10}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  get-media-clips:
+    speakeasy-default-get-media-clips:
+      parameters:
+        path:
+          sourceMediaId: "fc733e3f-2fba-4c3d-9388-2511dc50d15f"
+        query:
+          offset: 5
+          limit: 20
+          orderBy: "asc"
+      responses:
+        "200":
+          application/json: {"success": true, "data": {"success": true, "data": [{"thumbnail": "https://images.fastpix.app/66dc7b0b-9dfb-4721-a738-837f89ccbd0a/thumbnail.png", "id": "b62427ec-07fd-4a89-b3c0-94909aaaa1da", "sourceMediaId": "fc733e3f-2fba-4c3d-9388-2511dc50d15f", "workspaceId": "a56a1e42-65ec-4f9d-9fc1-89d24cd59348", "metadata": {}, "maxResolution": "480p", "sourceResolution": "480p", "status": "failed", "sourceAccess": false, "playbackIds": [{"id": "66dc7b0b-9dfb-4721-a738-837f89ccbd0a", "accessPolicy": "public", "accessRestrictions": {"domains": {"defaultPolicy": "allow", "allow": [], "deny": []}, "userAgents": {"defaultPolicy": "allow", "allow": [], "deny": []}}}], "tracks": [{"id": "a0dd6283-001a-41eb-91ed-851de81e9714", "type": "video", "width": 640, "height": 360, "status": "Ready", "languageCode": "und", "languageName": "default"}], "isAudioOnly": false, "subtitleAvailable": false, "duration": "00:00:20", "aspectRatio": "16:9", "createdAt": "2025-03-12T06:17:26.403017Z", "updatedAt": "2025-03-12T06:17:41.863577Z"}], "pagination": {"totalRecords": 4, "currentOffset": 1, "offsetCount": 4}}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: sourceMediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  update-media-summary:
+    speakeasy-default-update-media-summary:
+      parameters:
+        path:
+          mediaId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+      requestBody:
+        application/json: {"generate": true, "summaryLength": 100}
+      responses:
+        "200":
+          application/json: {"success": true, "data": {"mediaId": "c695988b-ff84-42ae-bb21-10f284fedb0e"}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  update-media-chapters:
+    speakeasy-default-update-media-chapters:
+      parameters:
+        path:
+          mediaId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+      requestBody:
+        application/json: {"chapters": true}
+      responses:
+        "200":
+          application/json: {"success": true, "data": {"mediaId": "c695988b-ff84-42ae-bb21-10f284fedb0e"}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  update-media-named-entities:
+    speakeasy-default-update-media-named-entities:
+      parameters:
+        path:
+          mediaId: "0cec3c88-c69d-4232-9b96-f0976327fa2d"
+      requestBody:
+        application/json: {"namedEntities": true}
+      responses:
+        "200":
+          application/json: {"success": true, "data": {"mediaId": "c695988b-ff84-42ae-bb21-10f284fedb0e"}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  update-media-moderation:
+    speakeasy-default-update-media-moderation:
+      parameters:
+        path:
+          mediaId: "0cec3c88-c69d-4232-9b96-f0976327fa2d"
+      requestBody:
+        application/json: {"moderation": {"type": "video"}}
+      responses:
+        "200":
+          application/json: {"success": true, "data": {"mediaId": "c695988b-ff84-42ae-bb21-10f284fedb0e", "isModerationEnabled": true}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  create-media-playback-id:
+    speakeasy-default-create-media-playback-id:
+      parameters:
+        path:
+          mediaId: "dbb8a39a-e4a5-4120-9f22-22f603f1446e"
+      requestBody:
+        application/json: {"accessPolicy": "public", "accessRestrictions": {"domains": {"allow": ["example.com", "trustedsite.org"], "deny": ["malicioussite.io", "spamdomain.net"]}, "userAgents": {"allow": ["Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36", "curl/7.68.0"], "deny": ["Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36", "PostmanRuntime/7.29.0"]}}, "drmConfigurationId": "123e4567-e89b-12d3-a456-426614174000", "resolution": "1080p"}
+      responses:
+        "201":
+          application/json: {"success": true, "data": {}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  delete-media-playback-id:
+    speakeasy-default-delete-media-playback-id:
+      parameters:
+        path:
+          mediaId: "dbb8a39a-e4a5-4120-9f22-22f603f1446e"
+        query:
+          playbackId: "dbb8a39a-e4a5-4120-9f22-22f603f1446e"
+      responses:
+        "200":
+          application/json: {"success": true}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media/playbackId not Found", "description": "The requested stream or PlaybackId could not be found. Please ensure the ID is correct and try again."}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  get-playback-id:
+    speakeasy-default-get-playback-id:
+      parameters:
+        path:
+          mediaId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+          playbackId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+      responses:
+        "200":
+          application/json: {"success": true, "data": {"id": "6ta85f64-5717-4562-b3fc-2c963f66afa6", "accessPolicy": "public"}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media/playbackId not Found", "description": "The requested stream or PlaybackId could not be found. Please ensure the ID is correct and try again."}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  create-a-playlist:
+    speakeasy-default-create-a-playlist:
+      requestBody:
+        application/json: {"name": "playlist name", "referenceId": "a1", "type": "smart", "description": "This is a playlist", "playOrder": "createdDate ASC", "limit": 20, "metadata": {"createdDate": {"startDate": "2024-11-11", "endDate": "2024-12-12"}, "updatedDate": {"startDate": "2024-11-11", "endDate": "2024-12-12"}}}
+      responses:
+        "201":
+          application/json: {"success": true, "data": {"id": "e3dfdf15-16bb-4835-98b9-484c1e4320cc", "name": "playist", "referenceId": "a1", "type": "smart", "description": "This is a playlist", "playOrder": "createdDate ASC", "metadata": {"createdDate": {"startDate": "2024-11-11", "endDate": "2024-12-12"}, "updatedDate": {"startDate": "2024-11-11", "endDate": "2024-12-12"}}, "mediaList": [{"createdAt": "2024-11-12T05:58:38.000708Z", "duration": "00:00:10", "id": "942e0ced-146b-487e-988f-6de578de1000", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://venus-images.fastpix.dev/ff31b32e-4979-4d2b-ad2a-685af43c9902/thumbnail.png"}, {"createdAt": "2024-12-05T07:23:18.000108Z", "duration": "00:00:10", "id": "6d12262b-0686-4131-9de2-bb515f7c0f38", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://mercury-images.fastpix.dev/e49a0d7b-6f2c-4743-84d1-45522cc20ded/thumbnail.png"}, {"createdAt": "2024-12-05T07:21:15.000508Z", "duration": "00:00:10", "id": "a1cd180e-f9b5-4e99-9d44-b9c9baabad89", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://mercury-images.fastpix.dev/e49a0d7b-6f2c-4743-84d1-45522cc20ded/thumbnail.png"}], "workspaceId": "d760b903-86ef-44d6-9b73-334130e0cf2d", "createdAt": "2025-06-04T13:29:39.409886Z", "updatedAt": "2025-06-04T13:29:39.409886Z", "mediaCount": 3}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "409":
+          application/json: {"success": false, "error": {"code": 409, "message": "playlist create failed", "description": "A playlist with the given reference ID already exists."}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  get-all-playlists:
+    speakeasy-default-get-all-playlists:
+      parameters:
+        query:
+          limit: 1
+          offset: 1
+      responses:
+        "200":
+          application/json: {"success": true, "data": [{"id": "db6e860f-cb57-43dd-8acf-39c9effd5608", "name": "playist", "type": "smart", "referenceId": "1n2", "createdAt": "2025-06-04T13:29:04.253244Z", "mediaCount": 0}, {"id": "5c18559f-c1b1-4697-9282-77211d4396bb", "name": "playist", "type": "smart", "referenceId": "1n1", "createdAt": "2025-06-04T13:01:05.073809Z", "mediaCount": 0}, {"id": "a4735902-b5e6-431f-8875-7a1a2cbc7a7b", "name": "okkokk", "type": "manual", "referenceId": "121q", "createdAt": "2025-06-04T12:17:38.917664Z", "mediaCount": 0}, {"id": "1ffce718-7072-4b61-9b27-e7d18198094d", "name": "Manishi", "type": "manual", "referenceId": "asdfasdfsa333", "createdAt": "2025-05-15T11:06:51.545280Z", "mediaCount": 0}, {"id": "2455174e-64d9-4324-86bd-80cb1af5b20a", "name": "playlist1", "type": "smart", "referenceId": "a111dfdfdafsdfe", "createdAt": "2025-05-12T12:55:24.368182Z", "mediaCount": 9}, {"id": "d55c4e51-e426-498f-b760-6f9357e2349e", "name": "playlist1", "type": "smart", "referenceId": "a111afsdfe", "createdAt": "2025-05-07T10:49:29.226943Z", "mediaCount": 9}, {"id": "63d73b6e-50dd-4653-990b-8a8df85ad09f", "name": "playlist1", "type": "smart", "referenceId": "afddafsdfe", "createdAt": "2025-05-07T10:48:09.179324Z", "mediaCount": 9}, {"id": "5a93de86-0848-4ab4-befe-8dba4b8433e5", "name": "playlist1", "type": "smart", "referenceId": "afdafsdfe", "createdAt": "2025-05-07T10:47:06.339271Z", "mediaCount": 9}, {"id": "d315b847-38c4-431f-b1b6-32dc5013700a", "name": "playlist1", "type": "smart", "referenceId": "afafsdfe", "createdAt": "2025-05-07T10:03:21.487649Z", "mediaCount": 9}, {"id": "86348042-6367-4dfc-b018-b3ee9934f45b", "name": "playlist1", "type": "manual", "referenceId": "a112hjkf3dd1dd20a", "createdAt": "2025-05-05T12:48:44.177451Z", "mediaCount": 2}], "pagination": {"totalRecords": 46, "currentOffset": 1, "offsetCount": 5}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+  get-playlist-by-id:
+    speakeasy-default-get-playlist-by-id:
+      parameters:
+        path:
+          playlistId: "<id>"
+      responses:
+        "200":
+          application/json: {"success": true, "data": {"id": "46d5fce1-683a-457f-86d7-c048bb429505", "name": "okkokk", "referenceId": "122q", "type": "manual", "description": "This Playlist contains nothing for now", "mediaList": [{"createdAt": "2025-05-27T09:37:52.445936Z", "duration": "00:00:10", "id": "a1cd180e-f9b5-4e99-9d44-b9c9baabad89", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://venus-images.fastpix.dev/bed25609-1887-4c49-91a5-5c6b1edeb1a2/thumbnail.png"}, {"createdAt": "2025-04-04T13:26:23.507284Z", "duration": "00:00:10", "id": "245800c3-7b73-47d9-a201-e961260dcb30", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://mercury-images.fastpix.dev/3c6ceeea-d24b-487f-9dd0-5a16148b5d46/thumbnail.png"}, {"createdAt": "2025-04-04T13:26:12.552840Z", "duration": "00:00:10", "id": "41316aac-5396-4278-8f44-08d5f2495b12", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://mercury-images.fastpix.dev/8989d0d3-5c5b-41b2-89d5-df6094e6093f/thumbnail.png"}], "workspaceId": "d760b903-86ef-44d6-9b73-334130e0cf2d", "createdAt": "2025-06-05T09:10:30.655275Z", "updatedAt": "2025-06-05T12:23:47.096690Z", "mediaCount": 3}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "playlist not found", "description": "The requested playlist doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "playlistId", "message": "is invalid"}]}}
+  update-a-playlist:
+    speakeasy-default-update-a-playlist:
+      parameters:
+        path:
+          playlistId: "<id>"
+      requestBody:
+        application/json: {"name": "updated name", "description": "updated description"}
+      responses:
+        "201":
+          application/json: {"success": true, "data": {"id": "e3dfdf15-16bb-4835-98b9-484c1e4320cc", "name": "playist", "referenceId": "a1", "type": "smart", "description": "This is a playlist", "playOrder": "createdDate ASC", "metadata": {"createdDate": {"startDate": "2024-11-11", "endDate": "2024-12-12"}, "updatedDate": {"startDate": "2024-11-11", "endDate": "2024-12-12"}}, "mediaList": [{"createdAt": "2024-11-12T05:58:38.000708Z", "duration": "00:00:10", "id": "942e0ced-146b-487e-988f-6de578de1000", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://venus-images.fastpix.dev/ff31b32e-4979-4d2b-ad2a-685af43c9902/thumbnail.png"}, {"createdAt": "2024-12-05T07:23:18.000108Z", "duration": "00:00:10", "id": "6d12262b-0686-4131-9de2-bb515f7c0f38", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://mercury-images.fastpix.dev/e49a0d7b-6f2c-4743-84d1-45522cc20ded/thumbnail.png"}, {"createdAt": "2024-12-05T07:21:15.000508Z", "duration": "00:00:10", "id": "a1cd180e-f9b5-4e99-9d44-b9c9baabad89", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://mercury-images.fastpix.dev/e49a0d7b-6f2c-4743-84d1-45522cc20ded/thumbnail.png"}], "workspaceId": "d760b903-86ef-44d6-9b73-334130e0cf2d", "createdAt": "2025-06-04T13:29:39.409886Z", "updatedAt": "2025-06-04T13:29:39.409886Z", "mediaCount": 3}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "playlistId", "message": "is invalid"}]}}
+  delete-a-playlist:
+    speakeasy-default-delete-a-playlist:
+      parameters:
+        path:
+          playlistId: "<id>"
+      responses:
+        "200":
+          application/json: {"success": true}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "playlist not found", "description": "The requested playlist doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "playlistId", "message": "is invalid"}]}}
+  add-media-to-playlist:
+    speakeasy-default-add-media-to-playlist:
+      parameters:
+        path:
+          playlistId: "<id>"
+      requestBody:
+        application/json: {"mediaIds": ["a1cd180e-f9b5-4e99-9d44-b9c9baabad89", "245800c3-7b73-47d9-a201-e961260dcb30", "41316aac-5396-4278-8f44-08d5f2495b12"]}
+      responses:
+        "201":
+          application/json: {"success": true, "data": {"id": "46d5fce1-683a-457f-86d7-c048bb429505", "name": "okkokk", "referenceId": "122q", "type": "manual", "description": "This Playlist contains nothing for now", "mediaList": [{"createdAt": "2025-05-27T09:37:52.445936Z", "duration": "00:00:10", "id": "a1cd180e-f9b5-4e99-9d44-b9c9baabad89", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://venus-images.fastpix.dev/bed25609-1887-4c49-91a5-5c6b1edeb1a2/thumbnail.png"}, {"createdAt": "2025-04-04T13:26:23.507284Z", "duration": "00:00:10", "id": "245800c3-7b73-47d9-a201-e961260dcb30", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://mercury-images.fastpix.dev/3c6ceeea-d24b-487f-9dd0-5a16148b5d46/thumbnail.png"}, {"createdAt": "2025-04-04T13:26:12.552840Z", "duration": "00:00:10", "id": "41316aac-5396-4278-8f44-08d5f2495b12", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://mercury-images.fastpix.dev/8989d0d3-5c5b-41b2-89d5-df6094e6093f/thumbnail.png"}], "workspaceId": "d760b903-86ef-44d6-9b73-334130e0cf2d", "createdAt": "2025-06-05T09:10:30.655275Z", "updatedAt": "2025-06-05T12:23:47.096690Z", "mediaCount": 3}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "playlist not found", "description": "The requested playlist doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "playlistId", "message": "is invalid"}]}}
+  change-media-order-in-playlist:
+    speakeasy-default-change-media-order-in-playlist:
+      parameters:
+        path:
+          playlistId: "<id>"
+      requestBody:
+        application/json: {"mediaIds": ["a1cd180e-f9b5-4e99-9d44-b9c9baabad89", "245800c3-7b73-47d9-a201-e961260dcb30", "41316aac-5396-4278-8f44-08d5f2495b12"]}
+      responses:
+        "201":
+          application/json: {"success": true, "data": {"id": "46d5fce1-683a-457f-86d7-c048bb429505", "name": "okkokk", "referenceId": "122q", "type": "manual", "description": "This Playlist contains nothing for now", "mediaList": [{"createdAt": "2025-05-27T09:37:52.445936Z", "duration": "00:00:10", "id": "a1cd180e-f9b5-4e99-9d44-b9c9baabad89", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://venus-images.fastpix.dev/bed25609-1887-4c49-91a5-5c6b1edeb1a2/thumbnail.png"}, {"createdAt": "2025-04-04T13:26:23.507284Z", "duration": "00:00:10", "id": "245800c3-7b73-47d9-a201-e961260dcb30", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://mercury-images.fastpix.dev/3c6ceeea-d24b-487f-9dd0-5a16148b5d46/thumbnail.png"}, {"createdAt": "2025-04-04T13:26:12.552840Z", "duration": "00:00:10", "id": "41316aac-5396-4278-8f44-08d5f2495b12", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://mercury-images.fastpix.dev/8989d0d3-5c5b-41b2-89d5-df6094e6093f/thumbnail.png"}], "workspaceId": "d760b903-86ef-44d6-9b73-334130e0cf2d", "createdAt": "2025-06-05T09:10:30.655275Z", "updatedAt": "2025-06-05T12:23:47.096690Z", "mediaCount": 3}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "playlist not found", "description": "The requested playlist doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "playlistId", "message": "is invalid"}]}}
+  delete-media-from-playlist:
+    speakeasy-default-delete-media-from-playlist:
+      parameters:
+        path:
+          playlistId: "<id>"
+      requestBody:
+        application/json: {"mediaIds": ["a1cd180e-f9b5-4e99-9d44-b9c9baabad89", "245800c3-7b73-47d9-a201-e961260dcb30", "41316aac-5396-4278-8f44-08d5f2495b12"]}
+      responses:
+        "201":
+          application/json: {"success": true, "data": {"id": "46d5fce1-683a-457f-86d7-c048bb429505", "name": "okkokk", "referenceId": "122q", "type": "manual", "description": "This Playlist contains nothing for now", "mediaList": [{"createdAt": "2025-05-27T09:37:52.445936Z", "duration": "00:00:10", "id": "a1cd180e-f9b5-4e99-9d44-b9c9baabad89", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://venus-images.fastpix.dev/bed25609-1887-4c49-91a5-5c6b1edeb1a2/thumbnail.png"}, {"createdAt": "2025-04-04T13:26:23.507284Z", "duration": "00:00:10", "id": "245800c3-7b73-47d9-a201-e961260dcb30", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://mercury-images.fastpix.dev/3c6ceeea-d24b-487f-9dd0-5a16148b5d46/thumbnail.png"}, {"createdAt": "2025-04-04T13:26:12.552840Z", "duration": "00:00:10", "id": "41316aac-5396-4278-8f44-08d5f2495b12", "sourceResolution": "1080p", "status": "Ready", "thumbnail": "https://mercury-images.fastpix.dev/8989d0d3-5c5b-41b2-89d5-df6094e6093f/thumbnail.png"}], "workspaceId": "d760b903-86ef-44d6-9b73-334130e0cf2d", "createdAt": "2025-06-05T09:10:30.655275Z", "updatedAt": "2025-06-05T12:23:47.096690Z", "mediaCount": 3}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "playlist not found", "description": "The requested playlist doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "playlistId", "message": "is invalid"}]}}
+  getDrmConfiguration:
+    speakeasy-default-get-drm-configuration:
+      parameters:
+        query:
+          offset: 1
+          limit: 10
+      responses:
+        "200":
+          application/json: {"success": true, "data": [{"id": "e3dfdf15-16bb-4835-98b9-484c1e4320cc"}], "pagination": {"totalRecords": 100, "currentOffset": 1, "offsetCount": 10}}
+        "400":
+          application/json: {"success": false, "error": {"code": 400, "message": "trial plan limits reached. Please upgrade", "description": "trial plan limits reached. Please upgrade plan to continue"}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+  getDrmConfigurationById:
+    speakeasy-default-get-drm-configuration-by-id:
+      parameters:
+        path:
+          drmConfigurationId: "4fa85f64-5717-4562-b3fc-2c963f66afa6"
+      responses:
+        "200":
+          application/json: {"success": true, "data": {"id": "e3dfdf15-16bb-4835-98b9-484c1e4320cc"}}
+        "400":
+          application/json: {"success": false, "error": {"code": 400, "message": "trial plan limits reached. Please upgrade", "description": "trial plan limits reached. Please upgrade plan to continue"}}
+        "401":
+          application/json: {"success": false, "error": {"code": 401, "message": "unauthorized", "description": "This happens because of 1)Miss match between access token and secret key 2)Miss match between access token and workspace 3)No valid Access token provided."}}
+        "403":
+          application/json: {"success": false, "error": {"code": 403, "message": "forbidden", "description": "The Access token does not have permissions to perform the request. Check access token's permissions. Read more https://docs.fastpix.io/docs/user-roles"}}
+        "404":
+          application/json: {"success": false, "error": {"code": 404, "message": "media workspace relation not found", "description": "The requested resource (eg: mediaId) doesn't exist in the workspace"}}
+        "422":
+          application/json: {"success": false, "error": {"code": 422, "message": "payload validation failed", "fields": [{"field": "fieldName", "message": "must not be null"}]}}
+examplesVersion: 1.0.2

@@ -1,0 +1,19 @@
+workflowVersion: 1.0.0
+speakeasyVersion: latest
+sources:
+    VIDEO ON DEMAND API:
+        inputs:
+            - location: ../fastpixondemand.yaml
+        output: .speakeasy/out.openapi.yaml
+        registry:
+            location: registry.speakeasyapi.dev/fps/language-sdk/video-on-demand-api
+targets:
+    client-sdk-fps:
+        target: typescript
+        source: VIDEO ON DEMAND API
+        codeSamples:
+            registry:
+                location: registry.speakeasyapi.dev/fps/language-sdk/video-on-demand-api-typescript-code-samples
+            labelOverride:
+                fixedValue: Typescript (SDK)
+            blocking: false

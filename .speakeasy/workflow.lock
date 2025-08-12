@@ -1,0 +1,37 @@
+speakeasyVersion: 1.601.0
+sources:
+    VIDEO ON DEMAND API:
+        sourceNamespace: video-on-demand-api
+        sourceRevisionDigest: sha256:9a8ee54d676f17f035398ab283ea082365185a7c8818fd0112fd7b0382891ad3
+        sourceBlobDigest: sha256:cce8fe3e88556c479251eb0e2fd14412dd080857c64dc66b5ea4979e18bd37b6
+        tags:
+            - latest
+            - 1.0.0
+targets:
+    client-sdk-fps:
+        source: VIDEO ON DEMAND API
+        sourceNamespace: video-on-demand-api
+        sourceRevisionDigest: sha256:9a8ee54d676f17f035398ab283ea082365185a7c8818fd0112fd7b0382891ad3
+        sourceBlobDigest: sha256:cce8fe3e88556c479251eb0e2fd14412dd080857c64dc66b5ea4979e18bd37b6
+        codeSamplesNamespace: video-on-demand-api-typescript-code-samples
+        codeSamplesRevisionDigest: sha256:d3f1add0a231bf143d1699487a5f34be727df6bc570ed40c89cf1a050cceecb5
+workflow:
+    workflowVersion: 1.0.0
+    speakeasyVersion: latest
+    sources:
+        VIDEO ON DEMAND API:
+            inputs:
+                - location: ../fastpixondemand.yaml
+            output: .speakeasy/out.openapi.yaml
+            registry:
+                location: registry.speakeasyapi.dev/fps/language-sdk/video-on-demand-api
+    targets:
+        client-sdk-fps:
+            target: typescript
+            source: VIDEO ON DEMAND API
+            codeSamples:
+                registry:
+                    location: registry.speakeasyapi.dev/fps/language-sdk/video-on-demand-api-typescript-code-samples
+                labelOverride:
+                    fixedValue: Typescript (SDK)
+                blocking: false

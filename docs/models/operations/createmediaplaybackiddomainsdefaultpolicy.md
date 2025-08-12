@@ -1,0 +1,20 @@
+# CreateMediaPlaybackIdDomainsDefaultPolicy
+
+Specifies the default access policy for domains. 
+If set to `allow`, all domains are allowed access unless otherwise specified in the `deny` list. 
+If set to `deny`, all domains are denied access unless otherwise specified in the `allow` list.
+
+
+## Example Usage
+
+```typescript
+import { CreateMediaPlaybackIdDomainsDefaultPolicy } from "client-sdk-fps/models/operations";
+
+let value: CreateMediaPlaybackIdDomainsDefaultPolicy = "deny";
+```
+
+## Values
+
+```typescript
+"allow" | "deny"
+```

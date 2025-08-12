@@ -1,0 +1,18 @@
+# UpdateMediaModerationRequest
+
+## Example Usage
+
+```typescript
+import { UpdateMediaModerationRequest } from "client-sdk-fps/models/operations";
+
+let value: UpdateMediaModerationRequest = {
+  mediaId: "0cec3c88-c69d-4232-9b96-f0976327fa2d",
+};
+```
+
+## Fields
+
+| Field                                                                                                      | Type                                                                                                       | Required                                                                                                   | Description                                                                                                | Example                                                                                                    |
+| ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `mediaId`                                                                                                  | *string*                                                                                                   | :heavy_check_mark:                                                                                         | The unique identifier assigned to the media when created. The value should be a valid UUID.<br/>           | 0cec3c88-c69d-4232-9b96-f0976327fa2d                                                                       |
+| `requestBody`                                                                                              | [operations.UpdateMediaModerationRequestBody](../../models/operations/updatemediamoderationrequestbody.md) | :heavy_minus_sign:                                                                                         | N/A                                                                                                        | {<br/>"moderation": {<br/>"type": "video"<br/>}<br/>}                                                      |
